@@ -1,0 +1,129 @@
+
+PS C:\Users\dance\hydra\QRDS> c:\Users\dance\hydra\QRDS\onboarding\00_total_setup.ps1
+=== NDS total setup started ===
+NSIS is available at C:\Program Files (x86)\NSIS\Bin\makensis.exe.
+ReplaceInFile.nsh was not found under C:\Program Files (x86)\NSIS\Include
+devkitPro installer build may fail without ReplaceInFile.nsh.
+nds-dev does not seem to be installed. Running installer step...
+Checking devkitPro at C:\devkitPro
+DEVKITPRO=C:\devkitPro
+DEVKITARM=C:\devkitPro\devkitARM
+Using bash at C:\devkitPro\msys2\usr\bin\bash.exe
+Updating devkitPro packages (dkp-pacman -Syu)...
+/opt/devkitpro/msys2/usr/bin/bash: line 1: dkp-pacman: command not found
+dkp-pacman -Syu failed. Please check from MSYS shell.
+NDS Hello World project already exists.
+Trying make in the project root if available...
+DEVKITPRO=C:\devkitPro
+DEVKITARM=C:\devkitPro\devkitARM
+Using make from C:\devkitPro\msys2\usr\bin
+Running make to build hw.nds...
+make: *** No targets.  Stop.
+make failed with exit code 2
+=== NDS total setup finished (or next manual steps were displayed) ===
+PS C:\Users\dance\hydra\QRDS> 
+
+======
+
+(TraeAI-5) C:\Users\dance\hydra\QRDS [0:] $ powershell (TraeAI-5) C:\Users\dance\hydra\QRDS [0:] $ powershell NoProfile -ExecutionPolicNoProfile -ExecutionPolicy Bypass -File .\onboarding\05-make-hw-nds.ps1
+NoProfile -ExecutionPolicy Bypass -File .\onboarding\05-make-hw-nds.ps1
+DEVKITPRO=C:\devkitPro
+NoProfile -ExecutionPolicy Bypass -File .\onboarding\05-make-hw-nds.ps1
+DEVKITPRO=C:\devkitPro
+DEVKITARM=C:\devkitPro\devkitARM
+NoProfile -ExecutionPolicy Bypass -File .\onboarding\05-make-hw-nds.ps1
+DEVKITPRO=C:\devkitPro
+DEVKITARM=C:\devkitPro\devkitARM
+Using make from C:\devkitPro\msys2\usr\bin    d spec file 'C:devkitPro/calico/share/ds9.oarding\05-make-hw-nds.ps1
+DEVKITPRO=C:\devkitPro
+DEVKITARM=C:\devkitPro\devkitARM
+Using make from C:\devkitPro\msys2\usr\bin   ad spec file 'C:devkitPro/calico/share/ds9.
+oarding\05-make-hw-nds.ps1
+DEVKITPRO=C:\devkitPro
+DEVKITARM=C:\devkitPro\devkitARM
+Using make from C:\devkitPro\msys2\usr\bin
+Running make to build hw.nds...
+linking hw.elf
+arm-none-eabi-gcc.exe: fatal error: cannot read spec file 'C:devkitPro/calico/share/ds9.specs': No such file or directory
+compilation terminated.
+make[1]: *** [C:\devkitPro\devkitARM/ds_rules:61: /home/dance/hydra/QRDS/hw.elf] Error 1
+make: *** [Makefile:51: build] Error 2
+make failed with exit code 2
+__Safe-Rm-Invoke-PowerShell: PowerShell.exe execution failed with exit code: 2
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:2] $
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:2] $ powershell -ExecutionPolicy Bypass -File "c:\Users\dance\hydra\QRDS\onboarding\05-make-hw-nds.ps1" -ProjectRoot "c:\Users\dance\hydra\QRDS"
+DEVKITPRO=C:/devkitPro
+DEVKITARM=C:/devkitPro/devkitARM
+Using make from C:\devkitPro\msys2\usr\bin
+Running make to build hw.nds...
+linking hw.elf
+bash: line 1: cc: command not found
+make[1]: *** [C:/devkitPro/devkitARM/ds_rules:61: /home/dance/hydra/QRDS/hw.elf] Error 127
+make: *** [Makefile:49: build] Error 2
+make failed with exit code 2
+__Safe-Rm-Invoke-PowerShell: PowerShell.exe execution failed with exit code: 2
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:2] $ 
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:2] $ powershell -ExecutionPolicy Bypass -File "c:\Users\dance\hydra\QRDS\onboarding\05-make-hw-nds.ps1" -ProjectRoot "c:\Users\dance\hydra\QRDS"
+DEVKITPRO=C:/devkitPro
+DEVKITARM=C:/devkitPro/devkitARM
+Using make from C:\devkitPro\msys2\usr\bin
+Running make to build hw.nds...
+linking hw.elf
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/bin/ld.exe: cannot find main.o: No such file or directory
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/bin/ld.exe: cannot find -lnds9: No such file or directory
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/bin/ld.exe: have you installed the static version of the nds9 library ?
+collect2.exe: error: ld returned 1 exit status
+make[1]: *** [C:/devkitPro/devkitARM/ds_rules:61: /home/dance/hydra/QRDS/hw.elf] Error 1
+make: *** [Makefile:53: build] Error 2
+make failed with exit code 2
+__Safe-Rm-Invoke-PowerShell: PowerShell.exe execution failed with exit code: 2
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:2] $ 
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:2] $ powershell -NoProfile -ExecutionPolicy Bypass -Command "$env:DEVKITPRO='C:/devkitPro'; $env:DEVKITARM='C:/devkitPro/devkitARM'; & 'C:\devkitPro\msys2\usr\bin\make.exe' clean; & 'C:\devkitPro\msys2\usr\bin\make.exe' V=1"
+=C:/devkitPro : The term '=C:/devkitPro' is not 
+recognized as the name of a cmdlet, function, script      
+file, or operable program. Check the spelling of the      
+name, or if a path was included, verify that the path is  
+correct and try again.
+At line:1 char:132
++ ... terminal\common\scripts\safe_rm_aliases.ps1';       
+='C:/devkitPro'; ='C:/d ...
++
+~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=C:/devki  
+   tPro:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException    
+
+=C:/devkitPro/devkitARM : The term 
+'=C:/devkitPro/devkitARM' is not recognized as the name   
+of a cmdlet, function, script file, or operable program.  
+Check the spelling of the name, or if a path was
+included, verify that the path is correct and try again.  
+At line:1 char:149
++ ... e_rm_aliases.ps1'; ='C:/devkitPro';
+='C:/devkitPro/devkitARM'; & 'C:\ ...
++
+~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=C:/devki  
+   tPro/devkitARM:String) [], CommandNotFoundException    
+    + FullyQualifiedErrorId : CommandNotFoundException    
+
+Makefile:4: *** "Please set DEVKITARM in your environment. export DEVKITARM=<path to>devkitARM".  Stop.
+Makefile:4: *** "Please set DEVKITARM in your environment. export DEVKITARM=<path to>devkitARM".  Stop.
+__Safe-Rm-Invoke-PowerShell: PowerShell.exe execution failed with exit code: 1
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:1] $ 
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:1] $ powershell -NoProfile -ExecutionPolicy Bypass -Command "[Environment]::SetEnvironmentVariable('V','1','Process'); & 'c:\Users\dance\hydra\QRDS\onboarding\05-make-hw-nds.ps1' -ProjectRoot 'c:\Users\dance\hydra\QRDS'"
+DEVKITPRO=C:/devkitPro
+DEVKITARM=C:/devkitPro/devkitARM
+Using make from C:\devkitPro\msys2\usr\bin
+Running make to build hw.nds...
+arm-none-eabi-gcc -LC:/devkitPro/calico/lib    -specs=C:/devkitPro/calico/share/ds9.specs -g -march=armv5te -mtune=arm946e-s -Wl,-Map,hw.map  main.o -lnds9  -lcalico_ds9  -o /home/dance/hydra/QRDS/hw.elf
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/bin/ld.exe: cannot find main.o: No such file or directory
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/bin/ld.exe: cannot find -lnds9: No such file or directory
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/bin/ld.exe: have you installed the static version of the nds9 library ?
+collect2.exe: error: ld returned 1 exit status
+make[1]: *** [C:/devkitPro/devkitARM/ds_rules:61: /home/dance/hydra/QRDS/hw.elf] Error 1
+make: *** [Makefile:53: build] Error 2
+make failed with exit code 2
+__Safe-Rm-Invoke-PowerShell: PowerShell.exe execution failed with exit code: 1
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:1] $ 
+(TraeAI-5) C:\Users\dance\hydra\QRDS [1:1] $ 
